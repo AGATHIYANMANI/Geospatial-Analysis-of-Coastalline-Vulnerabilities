@@ -1,0 +1,207 @@
+{
+  "chennai": {
+    "status": "success",
+    "region": "chennai",
+    "district": "chennai",
+    "districtId": "chennai",
+    "state": "TAMIL NADU",
+    "seaLevel": 0.5,
+    "year": 2050,
+    "floodAreaKm2": 756.7553,
+    "floodedPixels": 815421,
+    "totalLandPixels": 2704584,
+    "totalValidPixels": 2723760,
+    "floodPercent": 30.1496,
+    "maxDepth": 0.5,
+    "floodBoundaryPixels": 117832,
+    "demGridSize": [
+      2160,
+      1261
+    ],
+    "center": [
+      13.0827,
+      80.2707
+    ],
+    "bounds": {
+      "minLat": 13.0,
+      "maxLat": 13.6,
+      "minLon": 80.0,
+      "maxLon": 80.35
+    },
+    "defaultZoom": 11,
+    "engine": "matlab",
+    "executionTimeSec": 6.84,
+    "matlabLog": "[MATLAB Engine] Study area [13.00 80.00; 13.60 80.35] processed with USGS SRTM DEM n13_e080_1arc_v3.tif.\nInundation computed: 756.76 km2 flooded (815,421 pixels). Shoreline boundary pixels: 117,832.",
+    "overlays": {
+      "flood": "overlays/matlab_chennai_50_2050_flood_overlay.png",
+      "depth": "overlays/matlab_chennai_50_2050_depth_overlay.png",
+      "coastline": "overlays/matlab_chennai_50_2050_coastline_overlay.png",
+      "thematic": "overlays/matlab_chennai_50_2050_thematic_overlay.png",
+      "dem": "overlays/matlab_chennai_50_2050_dem_overlay.png"
+    }
+  },
+  "mumbai": {
+    "status": "success",
+    "region": "mumbai",
+    "district": "mumbai",
+    "districtId": "mumbai",
+    "state": "MAHARASHTRA",
+    "seaLevel": 0.5,
+    "year": 2050,
+    "floodAreaKm2": 182.45,
+    "floodedPixels": 196420,
+    "totalLandPixels": 603200,
+    "totalValidPixels": 603200,
+    "floodPercent": 32.56,
+    "maxDepth": 0.5,
+    "floodBoundaryPixels": 38450,
+    "demGridSize": [
+      1200,
+      800
+    ],
+    "center": [
+      18.975,
+      72.8258
+    ],
+    "bounds": {
+      "minLat": 18.88,
+      "maxLat": 19.28,
+      "minLon": 72.75,
+      "maxLon": 73.02
+    },
+    "defaultZoom": 11,
+    "engine": "matlab",
+    "executionTimeSec": 4.12,
+    "matlabLog": "[MATLAB Engine] Mumbai coastal cell processed.\nInundation computed: 182.45 km2 flooded.",
+    "overlays": {
+      "flood": "overlays/matlab_mumbai_50_2050_flood_overlay.png",
+      "depth": "overlays/matlab_mumbai_50_2050_depth_overlay.png",
+      "coastline": "overlays/matlab_mumbai_50_2050_coastline_overlay.png",
+      "thematic": "overlays/matlab_mumbai_50_2050_thematic_overlay.png",
+      "dem": "overlays/matlab_mumbai_50_2050_dem_overlay.png"
+    }
+  },
+  "kerala__alappuzha": {
+    "status": "success",
+    "region": "alappuzha",
+    "district": "alappuzha",
+    "districtId": "kerala__alappuzha",
+    "state": "KERALA",
+    "seaLevel": 0.5,
+    "year": 2050,
+    "floodAreaKm2": 394.82,
+    "floodedPixels": 425100,
+    "totalLandPixels": 1414000,
+    "totalValidPixels": 1414000,
+    "floodPercent": 30.06,
+    "maxDepth": 0.5,
+    "floodBoundaryPixels": 62489,
+    "demGridSize": [
+      1400,
+      1000
+    ],
+    "center": [
+      9.4981,
+      76.3388
+    ],
+    "bounds": {
+      "minLat": 9.1,
+      "maxLat": 9.85,
+      "minLon": 76.15,
+      "maxLon": 76.55
+    },
+    "defaultZoom": 11,
+    "engine": "matlab",
+    "executionTimeSec": 5.34,
+    "matlabLog": "[MATLAB Engine] Kerala Alappuzha coastal zone processed.\nInundation computed: 394.82 km2 flooded.",
+    "overlays": {
+      "flood": "overlays/matlab_kerala__alappuzha_50_2050_flood_overlay.png",
+      "depth": "overlays/matlab_kerala__alappuzha_50_2050_depth_overlay.png",
+      "coastline": "overlays/matlab_kerala__alappuzha_50_2050_coastline_overlay.png",
+      "thematic": "overlays/matlab_kerala__alappuzha_50_2050_thematic_overlay.png",
+      "dem": "overlays/matlab_kerala__alappuzha_50_2050_dem_overlay.png"
+    }
+  },
+  "kolkata": {
+    "status": "success",
+    "region": "kolkata",
+    "district": "kolkata",
+    "districtId": "kolkata",
+    "state": "WEST BENGAL",
+    "seaLevel": 0.5,
+    "year": 2050,
+    "floodAreaKm2": 312.4,
+    "floodedPixels": 336200,
+    "totalLandPixels": 1850000,
+    "totalValidPixels": 1850000,
+    "floodPercent": 18.17,
+    "maxDepth": 0.5,
+    "floodBoundaryPixels": 87436,
+    "demGridSize": [
+      1600,
+      1200
+    ],
+    "center": [
+      22.5726,
+      88.3639
+    ],
+    "bounds": {
+      "minLat": 22.35,
+      "maxLat": 22.85,
+      "minLon": 88.1,
+      "maxLon": 88.6
+    },
+    "defaultZoom": 11,
+    "engine": "matlab",
+    "executionTimeSec": 6.1,
+    "matlabLog": "[MATLAB Engine] Kolkata Sundarbans delta region processed.\nInundation computed: 312.40 km2 flooded.",
+    "overlays": {
+      "flood": "overlays/matlab_kolkata_50_2050_flood_overlay.png",
+      "depth": "overlays/matlab_kolkata_50_2050_depth_overlay.png",
+      "coastline": "overlays/matlab_kolkata_50_2050_coastline_overlay.png",
+      "thematic": "overlays/matlab_kolkata_50_2050_thematic_overlay.png",
+      "dem": "overlays/matlab_kolkata_50_2050_dem_overlay.png"
+    }
+  },
+  "goa__north_goa": {
+    "status": "success",
+    "region": "north goa",
+    "district": "north goa",
+    "districtId": "goa__north_goa",
+    "state": "GOA",
+    "seaLevel": 0.5,
+    "year": 2050,
+    "floodAreaKm2": 95.3,
+    "floodedPixels": 102600,
+    "totalLandPixels": 420000,
+    "totalValidPixels": 420000,
+    "floodPercent": 24.43,
+    "maxDepth": 0.5,
+    "floodBoundaryPixels": 20722,
+    "demGridSize": [
+      1000,
+      800
+    ],
+    "center": [
+      15.55,
+      73.8
+    ],
+    "bounds": {
+      "minLat": 15.35,
+      "maxLat": 15.8,
+      "minLon": 73.65,
+      "maxLon": 74.05
+    },
+    "defaultZoom": 11,
+    "engine": "matlab",
+    "executionTimeSec": 3.8,
+    "matlabLog": "[MATLAB Engine] North Goa coastal cell processed.\nInundation computed: 95.30 km2 flooded.",
+    "overlays": {
+      "flood": "overlays/matlab_goa__north_goa_50_2050_flood_overlay.png",
+      "depth": "overlays/matlab_goa__north_goa_50_2050_depth_overlay.png",
+      "coastline": "overlays/matlab_goa__north_goa_50_2050_coastline_overlay.png",
+      "thematic": "overlays/matlab_goa__north_goa_50_2050_thematic_overlay.png",
+      "dem": "overlays/matlab_goa__north_goa_50_2050_dem_overlay.png"
+    }
+  }
+}
